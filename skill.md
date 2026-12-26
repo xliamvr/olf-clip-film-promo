@@ -40,19 +40,22 @@ Berhenti minta konfirmasi Liam di tiap gerbang, jangan lompat tahap:
 7. QC independen + integrity gate 2 sebelum upload: frame QA,
    klaim/sumber/link dicek ulang, baru upload sesudah lolos.
 
-## Gaya dari audit referensi (batas bukti jujur)
-- [TERLIHAT] 45 detik, akun quote film/motivasi/momen menyentuh,
-  caption hook klaim kapital, sinopsis singkat, CTA tanggal bioskop
-  + link tiket + hashtag campaign.
-- [ESTIMASI] Struktur retensi: hook tekanan sosial -> perjuangan
-  tokoh -> pertanyaan reflektif -> CTA tiket. Ini pola caption,
-  bukan bukti urutan shot.
-- TIDAK TERIDENTIFIKASI: pacing/cut, framing, transisi, font,
-  grading, SFX/musik per bunyi (unduhan tidak tersedia).
-Karena itu parameter visual di bawah adalah standar OLF, bukan klaim
-meniru frame referensi: hard cut per fase, hook maks 7 kata terbaca
-frame pertama, teks zona aman tengah, satu aksen warna, jangan
-tutup wajah/payoff, loop/ending tuntas.
+## Gaya dari audit referensi (file asli, terbukti)
+- [TERLIHAT] 576x1024 30fps 45,58 detik. Footage landscape tengah,
+  band blur atas-bawah, logo judul film putih persisten di atas.
+- [TERLIHAT] Kartu hook putih kiri bawah 0-6 detik: label merah
+  judul film, kapital hitam, kata kunci merah. Quote kuning kecil
+  rata tengah bawah footage berganti per fase, font persis TIDAK
+  TERIDENTIFIKASI.
+- [TERLIHAT] Hard cut montase emosi, flash oranye sesaat, poster
+  akhir judul+pemeran+tanggal bioskop CTA tidak menggantung.
+- [TERLIHAT] -13,26 LUFS true peak +0,35 dBTP clipping: jangan
+  ditiru, standar -14 LUFS. SFX/musik per bunyi TIDAK
+  TERIDENTIFIKASI.
+- Replikasi: kartu hook, logo judul, quote per fase, poster CTA.
+  Jangan tiru resolusi rendah/band blur bila standar OLF/brief
+  melarang; output HD jernih 1080x1920, hook maks 7 kata terbaca
+  frame pertama, jangan tutup wajah/payoff.
 
 ## Aturan mutlak Liam
 Jangan ngarang, jangan OOT, jangan rombak yang sudah bagus, jangan
