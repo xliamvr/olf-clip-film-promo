@@ -111,3 +111,43 @@ Jangan ngarang, jangan OOT, jangan rombak yang sudah bagus, jangan
 cut bagian penting, kritik lokal, ragu pertahankan dan tanya,
 [DIUBAH]/[DIPERTAHANKAN] sebelum eksekusi dan [ALASAN] sesudahnya.
 Perintah Liam langsung dikerjakan sesuai skill.
+
+### Setiap detik wajib skill riset, jangan ngarang (2026-12-26)
+Intinya: setiap detik apa pun itu — font, gambar, video, rekaman,
+thumbnail, caption — semuanya pakai skill riset, jangan ngarang.
+Tidak ada elemen yang boleh asal tempel, asal pilih, atau dikarang
+di detik mana pun. Berlaku untuk seluruh klip dari frame pertama
+sampai frame terakhir, termasuk:
+
+- Font: keluarga, bobot, ukuran, warna, layout, hierarki, margin,
+  alignment, line-height, dan timing kemunculan tiap kata diriset
+  dari referensi/brief dan dibuktikan di QA frame. Font persis
+  tidak teridentifikasi = TIDAK TERIDENTIFIKASI, pakai padanan
+  terdekat dan nyatakan sebagai padanan, jangan klaim persis.
+- Gambar: tiap gambar/poster/end card/logo dari materi resmi atau
+  sumber berlisensi tercatat di ledger; posisi, ukuran, rasio, dan
+  durasi tampil diriset, jangan gambar karangan tanpa sumber.
+- Video/rekaman: tiap scene/detik footage dipilih lewat SOP
+  pencarian scene (sisir materi, skor, fact-check konteks,
+  Devil's Advocate, ledger timestamp); crop/zoom/rasio aspek,
+  transisi, dan urutan scene diriset, jangan asal potong.
+- Thumbnail/cover: frame, muka, judul, label, dan layout diriset
+  dari momen terkuat terbukti, bukan cover hitam dan bukan frame
+  asal; judul thumbnail sama dengan bahasan klip, jangan clickbait
+  karangan.
+- Caption/subtitle/hook/quote: tiap kata dari ucapan asli, brief,
+  atau sumber terverifikasi di ledger; timing per kata mengikuti
+  beat ucapan/lagu hasil riset. Kata, klaim, judul lagu, nama,
+  tanggal, dan angka yang tidak terverifikasi jangan ditulis
+  sebagai fakta — tandai [TIDAK TERVERIFIKASI]/[CELAH BUKTI] atau
+  TIDAK TERIDENTIFIKASI, lalu tanya Liam.
+- Lagu/SFX/audio: pilihan lagu, mood, titik potong, dan lisensi
+  diriset (skill riset musik di repo ini); jangan instrumen,
+  jangan klaim judul/artis/lisensi yang belum terbukti.
+- Warna, filter/grading, efek, dan transisi tiap detik mengikuti
+  referensi/brief hasil riset, bukan selera karangan pemakai skill.
+
+Gate-nya keras: elemen tanpa dasar riset/ledger = belum lolos,
+jangan render dan jangan upload. Ragu atau tidak ada data:
+pertahankan yang sudah terbukti dan tanya Liam, jangan menebak.
+Melanggar satu elemen saja = pekerjaan gagal, ulangi sesuai aturan.
