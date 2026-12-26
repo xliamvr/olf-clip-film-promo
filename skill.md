@@ -175,3 +175,18 @@ Kriteria pilih tiap rasio, dibuktikan di QA frame sebelum render:
   rasio terpilih menang. Skor per rasio dicatat di ledger.
 
 Rasio tanpa riset/skor/ledger = belum lolos, jangan render.
+
+### Riset akademik tertanam di repo ini (2026-12-26)
+Takut ORPHEUS/ATHENA tidak membaca dua skill terpisah, metodologi
+olf_academic_research disematkan ke repo ini di
+templates/riset-akademik.md, ditulis ulang orisinal untuk film promo:
+deep research/fact-check, screening scene, reviewer + Devil's
+Advocate, menulis hook/caption, citation integrity gate dua kali,
+pipeline bergerbang. Wajib dibaca sebelum riset/render; membaca
+skill.md saja belum cukup. Kredit CC BY-NC di
+references/ATTRIBUTION.md, tidak dijual/dibundel komersial.
+Banding rasio footage memakai templates/banding-rasio.md: bandingkan
+1:1, 3:4, 4:6, 16:9 di kanvas 9:16 dengan matriks skor, skor
+tertinggi tercocok dipilih, Devil's Advocate tiap rasio, ledger
+wajib. Pola penyematan yang sama nanti ke gaming/lifestyle/music
+dll, jangan dikerjakan sebelum Liam menyuruh.

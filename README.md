@@ -13,3 +13,8 @@ frame, font, SFX, atau grading yang tidak teramati.
 
 Mulai dari `skill.md`, lalu `workflow/workflow.md` dan `templates/`.
 Skill ini tidak dijual/dibundel komersial (lihat references/ATTRIBUTION.md).
+
+Metodologi riset akademik tertanam di repo ini
+(templates/riset-akademik.md) supaya pemakai tidak harus membaca
+skill akademik terpisah. Banding rasio footage berskor ada di
+templates/banding-rasio.md.
