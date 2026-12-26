@@ -1,0 +1,12 @@
+name: olf_clip_film_promo
+title: OLF Clip Film Promo
+version: 1.0.0
+pillar: FILM_PROMO
+description: "Klip promosi film terverifikasi: hook klaim, momen, CTA tiket, fact-check, atribusi, devil's advocate."
+entry: skill.md
+templates: templates/
+workflow: workflow/workflow.md
+parameters: references/parameters.json
+research: references/audit-referensi.md
+owner: xliamvr - Olympus Forge
+license: NonCommercial-OLF

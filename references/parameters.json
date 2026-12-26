@@ -1,0 +1,19 @@
+{
+  "canvas": "1080x1920",
+  "fps": 30,
+  "duration_s": [
+    20,
+    60
+  ],
+  "hook_max_words": 7,
+  "loudness_lufs": -14,
+  "source_min_height": 1080,
+  "fact_check_sources_min": 2,
+  "gates": [
+    "hak",
+    "citation",
+    "devils_advocate",
+    "qc",
+    "integrity2"
+  ]
+}
