@@ -176,6 +176,36 @@ Kriteria pilih tiap rasio, dibuktikan di QA frame sebelum render:
 
 Rasio tanpa riset/skor/ledger = belum lolos, jangan render.
 
+### Standarisasi HD (2026-12-26)
+Jangan yang burik di-up. Standar HD jadi pertimbangan wajib di
+setiap tahap, bukan cuma output akhir:
+
+- Sumber: ambil materi pada resolusi tertinggi yang tersedia
+  secara resmi/berlisensi. Minimal 1080; kalau opsi resolusi
+  lebih tinggi tersedia (mis. 1440/2160/4K), pakai yang paling
+  tinggi. Jangan memilih versi rendah/burik padahal versi HD
+  atau lebih tinggi ada.
+- Footage: crop/zoom/rasio footage di dalam kanvas 9:16 tidak
+  boleh memaksa upscale sampai soft, pecah, atau burik. Hitung
+  resolusi efektif hasil crop dan faktor upscale-nya; utamakan
+  downscale dari sumber tertinggi.
+- Output: minimal 1080x1920 HD jernih. Kalau brief/platform dan
+  materi mendukung output lebih tinggi tanpa mengorbankan rasio,
+  ketajaman, atau aturan campaign, pakai yang paling tinggi yang
+  tersedia dan aman.
+- Thumbnail/cover: minimal 1080 pada sisi pendeknya, diambil dari
+  frame sumber resolusi tertinggi, tajam dan tidak pecah; jangan
+  upscale frame kecil/burik jadi thumbnail.
+- Skor riset: resolusi/ketajaman sumber, resolusi efektif sesudah
+  crop, dan faktor upscale masuk skor pencarian scene dan banding
+  rasio. Scene/rasio yang burik atau memaksa upscale besar kalah
+  dari pilihan yang menjaga HD jernih, kecuali brief resmi hanya
+  menyediakan materi itu; keterbatasan tersebut wajib dicatat di
+  ledger dan dilaporkan jujur, jangan diklaim HD.
+- QC: cek resolusi sumber, footage, output, dan thumbnail sebelum
+  render/upload. Di bawah standar atau burik padahal opsi lebih
+  tinggi tersedia = belum lolos, jangan render/upload.
+
 ### Riset akademik tertanam di repo ini (2026-12-26)
 Takut ORPHEUS/ATHENA tidak membaca dua skill terpisah, metodologi
 olf_academic_research disematkan ke repo ini di
