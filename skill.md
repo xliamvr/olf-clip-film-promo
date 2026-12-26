@@ -83,6 +83,22 @@ Berhenti minta konfirmasi Liam di tiap gerbang, jangan lompat tahap:
   (akhir frasa/chorus/payoff), jangan potong tengah lirik dan jangan
   terlalu pendek sampai menggantung. Momen footage diperpanjang
   mengikuti lagu, end card sesudahnya.
+- Pencarian scene yang pas jangan ngasal, pakai skill riset:
+  1. Sisir semua materi yang disediakan brief (semua subfolder/file),
+     jangan hanya file pertama; catat inventaris materi di ledger.
+  2. Skor tiap kandidat scene: kekuatan hook 0-3 detik, emosi/
+     ekspresi, kejelasan konteks tanpa spoiler, kesesuaian mood lagu,
+     kualitas/rasio footage untuk zoom 9:16, payoff visual.
+  3. Fact-check konteks scene: siapa, kejadian apa, posisi di film,
+     cocokkan brief/sumber resmi; konteks tidak terverifikasi tandai
+     [TIDAK TERVERIFIKASI], jangan dikarang jadi caption.
+  4. Devil's Advocate per kandidat teratas: kenapa scene ini bisa
+     gagal, apakah spoiler, apakah penonton paham tanpa konteks,
+     apakah ada scene lain yang lebih kuat.
+  5. Alasan pilih ditulis spesifik per scene terpilih, bukan umum.
+  6. Ledger timestamp wajib: file sumber, timestamp mulai-selesai
+     tiap scene yang dipakai, skor, alasan, sumber konteks.
+     Scene tanpa ledger = belum lolos, jangan render.
 - Skill riset musik termasuk di repo ini, bukan cuma memilih satu
   lagu: riset lagu viral TikTok per mood (sad/happy/tense/
   inspiratif), titik potong lagu, gerbang lisensi/hak pakai, dan
