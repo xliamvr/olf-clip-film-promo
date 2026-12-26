@@ -57,6 +57,39 @@ Berhenti minta konfirmasi Liam di tiap gerbang, jangan lompat tahap:
   melarang; output HD jernih 1080x1920, hook maks 7 kata terbaca
   frame pertama, jangan tutup wajah/payoff.
 
+## Aturan Liam 2026-12-26 (patokan contoh film promo)
+- Patokan hasil adalah referensi TikTok yang diberikan Liam: samakan
+  bahasa visualnya (kartu hook, logo judul, quote per fase, poster/
+  end card CTA), bukan gaya karangan sendiri. Beda dari referensi =
+  revisi, bukan dibela.
+- Layar footage diperbesar: zoom/crop mengikuti subjek, rasio aspek
+  disesuaikan ke 9:16 sebisa mungkin tanpa gepeng. Dilarang footage
+  kecil full-width di tengah kanvas kosong. Band blur hanya bila
+  memang persis referensi/brief dan tidak mengecilkan layar; muka/
+  subjek dan aksi penting jangan kepotong.
+- Font dan layout diriset dulu sebelum render: bedah referensi
+  (hierarki, bobot, ukuran relatif, margin, alignment, line-height,
+  zona aman, warna) lalu penataan yang benar diterapkan. Font persis
+  tidak teridentifikasi jangan diklaim; pakai padanan terdekat dan
+  buktikan di QA frame berdampingan referensi.
+- Momen diriset pakai skill ini + riset akademik, jangan ngasal:
+  fact-check, Devil's Advocate, ledger sumber, alasan momen
+  terkuat dipilih. Capek-capek skill dibuat, wajib dipakai.
+- Lagu: JANGAN instrumen/instrumental sintesis. Pakai lagu bervokal
+  yang pas mood-nya (mis. galau untuk momen galau seperti referensi
+  TikTok); lagu Indonesia atau luar negeri boleh, yang penting pas.
+  Judul/artis tidak teridentifikasi jangan dikarang.
+- Durasi klip menyesuaikan lagu: berhenti di titik natural lagu
+  (akhir frasa/chorus/payoff), jangan potong tengah lirik dan jangan
+  terlalu pendek sampai menggantung. Momen footage diperpanjang
+  mengikuti lagu, end card sesudahnya.
+- Skill riset musik termasuk di repo ini, bukan cuma memilih satu
+  lagu: riset lagu viral TikTok per mood (sad/happy/tense/
+  inspiratif), titik potong lagu, gerbang lisensi/hak pakai, dan
+  ledger sumber. Lagu viral chart/trending adalah referensi mood,
+  bukan izin pakai; upload/claim hanya sound resmi platform atau
+  lisensi/izin tertulis, contoh pribadi tidak di-upload apa adanya.
+
 ## Aturan mutlak Liam
 Jangan ngarang, jangan OOT, jangan rombak yang sudah bagus, jangan
 cut bagian penting, kritik lokal, ragu pertahankan dan tanya,
