@@ -15,5 +15,19 @@
     "devils_advocate",
     "qc",
     "integrity2"
+  ],
+  "benchmark_duplicate": "filosofi-teras-final-49.2s-2026-12-27",
+  "footage_ratio_primary": "1:1",
+  "footage_ratio_if_too_zoomed": "4:3",
+  "music": "vocal_singer_galau_or_mood_match_no_instrumental",
+  "music_delivery": "official_platform_sound_below_dialogue",
+  "hook_research_required": true,
+  "song_research_required": true,
+  "ending": "fade_smooth_payoff_complete_cta_poster_full_width",
+  "qa_frames": [
+    "awal",
+    "tengah",
+    "payoff",
+    "cta"
   ]
 }

@@ -220,3 +220,72 @@ Banding rasio footage memakai templates/banding-rasio.md: bandingkan
 tertinggi tercocok dipilih, Devil's Advocate tiap rasio, ledger
 wajib. Pola penyematan yang sama nanti ke gaming/lifestyle/music
 dll, jangan dikerjakan sebelum Liam menyuruh.
+
+### Patokan terkunci duplikat video final Filosofi Teras (Liam, 2026-12-27)
+Liam: "terapkan dan kirimkan ke orpheus dong skillnya. harus sama
+semua gitu. apa yg kamu kerjakan di video itu orpheus juga harus
+mengikutinya dari segala aspek. ... terapkan se duplikat duplikatnya"
+
+Setiap video film promo ORPHEUS/ATHENA mengikuti persis cara video
+final Filosofi Teras 49,2 detik dari segala aspek, bukan tafsir
+sendiri. Satu aspek beda tanpa alasan riset tertulis = revisi.
+
+Cara kerja wajib, urut:
+1. Tiga lapis selalu: skill clip film promo ini + riset akademik
+   fact-check (templates/riset-akademik.md) + brief asli campaign.
+   Brief asli mengalahkan default; larangan brief (mis. AI) ditaati.
+2. Ledger timestamp terverifikasi: tiap scene dicatat file sumber,
+   timestamp mulai-selesai, skor, alasan, sumber konteks; timestamp
+   diverifikasi transkripsi dan cek frame sendiri, bukan percaya
+   catatan orang lain. Kartu produser/sutradara/logo studio di
+   trailer dibuang semua.
+3. Judul/hook wajib hasil riset tertulis, bukan asal: fact-check
+   minimal 2 sumber independen (film, rumah produksi, sutradara,
+   tanggal tayang, konflik tokoh), hook maks 7 kata menyebut
+   konflik filmnya jelas dan terbaca frame pertama, payoff-nya
+   dibayar dialog/momen di klip. Quote resmi trailer tanpa konteks
+   film dipakai sebagai isi, bukan hook. Devil's Advocate hook
+   ditulis sebelum render.
+4. Layout duplikat: kanvas 1080x1920, logo judul film + tanggal
+   tayang persisten di atas, kartu hook putih kiri bawah 0-6 detik
+   (label merah judul film + rumah produksi, hook hitam kapital,
+   sub tanggal tayang), quote kuning kecil rata tengah di bawah
+   footage berganti per fase, poster CTA akhir.
+5. Letterbox bawaan sumber dibuang dulu sebelum crop, supaya tidak
+   ada strip hitam dari sumber. Latar pengisi sisa kanvas adalah
+   blur gelap dari frame yang sama, bukan band hitam polos.
+   Dilarang band hitam/letterbox/pillarbox/strip blur polos di
+   atas, tengah, atau bawah; ada band = QA gagal, render ulang.
+6. Subtitle hanya dialog asli hasil transkripsi yang dikoreksi
+   manual, tidak ada dialog karangan, tidak menutup wajah/payoff.
+7. Ending smooth: payoff dialog selesai utuh tidak dipotong tengah
+   kalimat, fade out payoff, fade in poster resmi memenuhi lebar
+   frame + teks CTA persis brief terbaca cukup lama, fade out
+   akhir. Ending gantung = gagal.
+8. Audio -14 LUFS, true peak aman di bawah 0 dBTP, blackdetect
+   bersih tanpa frame hitam.
+9. QA frame wajib awal, tengah, payoff, dan CTA akhir; cek visual
+   frame aslinya, bukan percaya log. Satu butir gagal = belum
+   lolos, jangan upload, render ulang.
+10. Paket posting: caption natural bahasa manusia tanpa em dash
+    dan tanpa tanda hubung ganda, CTA persis brief, kredit sumber,
+    hashtag diketik dan dipilih dari suggestion sampai bold,
+    label AI mati, cover frame awal kartu hook, publik.
+
+Musik (tambahan Liam 2026-12-27):
+- DILARANG instrumen/instrumental sintesis dalam bentuk apa pun.
+- Wajib lagu pakai penyanyi bervokal, galau atau menyesuaikan
+  mood film, kandidatnya diriset tertulis (judul, artis, alasan
+  mood, titik potong) di ledger, bukan asal pilih.
+- Lagu copyright tidak dibundel ke file. Saat upload pakai sound
+  resmi platform, volume di bawah dialog, jangan mengganti audio
+  dialog asli. Durasi klip mengikuti frasa/payoff lagu, berhenti
+  di titik natural, jangan potong tengah lirik.
+
+Ukuran footage (tambahan Liam 2026-12-27):
+- Utama 1:1 (1080x1080) di tengah kanvas 9:16.
+- Bila footage terlalu zoom, wajah terlalu besar memenuhi layar,
+  atau konteks scene hilang, pakai 4:3.
+- Rasio lain (3:4, 4:6, 16:9) hanya bila skor riset banding rasio
+  terbukti lebih baik dan tidak melanggar dua aturan di atas;
+  alasan dan skor dicatat di ledger.
