@@ -18,3 +18,8 @@ Metodologi riset akademik tertanam di repo ini
 (templates/riset-akademik.md) supaya pemakai tidak harus membaca
 skill akademik terpisah. Banding rasio footage berskor ada di
 templates/banding-rasio.md.
+
+Patokan terkunci duplikat video final Filosofi Teras 49,2 detik
+(Liam 2026-12-27) ada di `skill.md`: ORPHEUS mengikuti persis cara
+video itu dari segala aspek, musik bervokal galau/menyesuaikan mood
+bukan instrumen, footage utama 1:1 dan 4:3 bila terlalu zoom.

@@ -289,3 +289,20 @@ Ukuran footage (tambahan Liam 2026-12-27):
 - Rasio lain (3:4, 4:6, 16:9) hanya bila skor riset banding rasio
   terbukti lebih baik dan tidak melanggar dua aturan di atas;
   alasan dan skor dicatat di ledger.
+
+Kelengkapan audit patokan final (Liam 2026-12-27, "kalo ada yg
+belum ada di skill clip film, masukin aja"):
+- Durasi jangan terlalu pendek: target 40-60 detik tempo natural
+  bila brief dan materi mengizinkan, beberapa fase dialog utuh
+  (hook emosi, eskalasi, konflik personal, payoff), bukan satu
+  potongan 10 detik yang menggantung. Brief durasi lebih pendek
+  mengalahkan target ini.
+- Font overlay padanan terdekat dinyatakan jujur sebagai padanan
+  (final Filosofi Teras memakai Liberation Sans Bold), font persis
+  referensi TIDAK TERIDENTIFIKASI jangan diklaim persis.
+- Keterbatasan sumber dinyatakan jujur: bila materi resmi hanya
+  720p letterbox sehingga crop upscale agak soft, catat di ledger
+  dan laporan, jangan klaim HD; versi resolusi tertinggi resmi
+  tetap wajib diusahakan dulu.
+- Submit campaign sesudah upload adalah bagian paket: laporkan
+  link posting dan status submit, bukan berhenti di upload.

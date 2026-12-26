@@ -3,14 +3,18 @@
 Perintah Liam (2026-12-26): bandingkan sendiri berdasarkan skill
 riset, cari skor tertinggi dan tercocok, lalu dipilih. Jangan asal
 milih. Keseluruhan output tetap 9:16 (1080x1920); yang dibandingkan
-hanya rasio footage film di dalamnya: 1:1, 3:4, 4:6, 16:9.
+hanya rasio footage film di dalamnya. Patokan Liam 2026-12-27:
+utama 1:1 di tengah kanvas; bila footage terlalu zoom, wajah
+terlalu besar, atau konteks hilang pakai 4:3; rasio lain
+(3:4, 4:6, 16:9) hanya bila skor riset terbukti lebih baik dan
+tidak melanggar dua aturan itu.
 Metodologi risetnya ada di `templates/riset-akademik.md` di repo ini,
 tidak perlu membaca skill akademik terpisah.
 
 ## Cara membandingkan (wajib, per scene terpilih)
 
 1. Ambil frame uji yang sama dari scene terpilih: frame hook, frame
-   emosi puncak, frame payoff. Crop frame yang sama ke empat rasio,
+   emosi puncak, frame payoff. Crop frame yang sama ke rasio kandidat (wajib 1:1 dan 4:3),
    subjek diposisikan mengikuti subjek, jangan gepeng/stretch.
 2. Hitung untuk tiap rasio: ukuran footage di kanvas (px dan % tinggi
    frame), faktor upscale dari resolusi sumber, tinggi band atas/
@@ -24,7 +28,7 @@ tidak perlu membaca skill akademik terpisah.
 5. Pilih skor total tertinggi yang tercocok. Seri: menangkan yang
    subjeknya paling utuh, lalu yang upscale-nya paling kecil, lalu
    yang paling dekat referensi/brief. Catat tie-break-nya.
-6. Buktikan pilihan di QA frame berdampingan empat rasio sebelum
+6. Buktikan pilihan di QA frame berdampingan rasio kandidat sebelum
    render penuh. Rasio tanpa matriks/ledger = belum lolos.
 
 ## Matriks skor (0-5 per kriteria, total maks 30)
@@ -49,6 +53,7 @@ rasio itu berapa pun totalnya.
 | 1:1 | | | | | | | | | | |
 | 3:4 | | | | | | | | | | |
 | 4:6 | | | | | | | | | | |
+| 4:3 | | | | | | | | | | |
 | 16:9 | | | | | | | | | | |
 
 Keputusan: rasio terpilih, skor, alasan spesifik, tie-break bila ada,
