@@ -151,3 +151,27 @@ Gate-nya keras: elemen tanpa dasar riset/ledger = belum lolos,
 jangan render dan jangan upload. Ragu atau tidak ada data:
 pertahankan yang sudah terbukti dan tanya Liam, jangan menebak.
 Melanggar satu elemen saja = pekerjaan gagal, ulangi sesuai aturan.
+
+### Rasio footage film di dalam kanvas 9:16 (2026-12-26)
+Keseluruhan output tetap 9:16. Rasio footage film di dalamnya bisa
+1:1, 3:4, 4:6, atau 16:9. Sesuaikan berdasarkan riset dulu lalu
+apply, jangan asal milih. Takutnya ada yang pasnya di 1:1 ya 1:1,
+yang lain ya rasio lainnya, berdasarkan riset saja.
+
+Kriteria pilih tiap rasio, dibuktikan di QA frame sebelum render:
+- Subjek utuh: muka/badan subjek utama tidak kepotong tepi,
+  kepala tidak mentok batas footage/band.
+- Aksi terbaca: gerakan, lawan main, dan konteks scene yang
+  membuat momennya kuat tetap kelihatan, bukan cuma subjeknya.
+- HD jernih: crop tidak upscale sampai soft/pecah; hitung faktor
+  upscale dari resolusi sumber, rasio yang memaksa upscale besar
+  kalah dari rasio yang menjaga ketajaman.
+- Band/logo/teks margin aman: band atas-bawah cukup untuk logo,
+  tanggal, kartu hook, dan quote tanpa kepotong dan tanpa
+  menimpa wajah/gameplay penting; lockup logo dihitung terhadap
+  tinggi band-nya.
+- Devil's Advocate tiap rasio: tulis kenapa 1:1, 3:4, 4:6, dan
+  16:9 masing-masing bisa gagal untuk scene ini, lalu alasan
+  rasio terpilih menang. Skor per rasio dicatat di ledger.
+
+Rasio tanpa riset/skor/ledger = belum lolos, jangan render.
